@@ -1,5 +1,5 @@
 {% set name = "overturemaps" %}
-{% set version = "2.1.1" %}
+{% set version = "2.1.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/overturemaps-{{ version }}.tar.gz
-  sha256: c8cdaf330271e348f70666fe5fde14a9f152037b59713e1fc355ab49b4249d9a
+  sha256: 7e89b3bdff9ecb27c663ab406d289539449b96d7ed54cd41992a70904aaf5676
 
 build:
   entry_points:
