@@ -1,5 +1,5 @@
 {% set name = "overturemaps" %}
-{% set version = "2.1.2" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/overturemaps-{{ version }}.tar.gz
-  sha256: 7e89b3bdff9ecb27c663ab406d289539449b96d7ed54cd41992a70904aaf5676
+  sha256: c490f1a64d9761286119575d47cdceb847f0d6794d97dbd561f9cdb87ea4826c
 
 build:
   entry_points:
@@ -24,13 +24,13 @@ requirements:
   run:
     - python >={{ python_min }},<4.0.0
     - click >=8.3.0
+    - colorama >=0.4.6
+    - msgspec >=0.20.0,<1
     - numpy >=1.26.4
-    - orjson
     - pyarrow >=15.0.2
+    - pyfiglet >=1.0.2
     - shapely >=2.1.0
-    - colorama
-    - pyfiglet
-    - tqdm
+    - tqdm >=4.67.3
 
 test:
   imports:
