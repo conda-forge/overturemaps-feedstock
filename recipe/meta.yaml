@@ -24,13 +24,13 @@ requirements:
   run:
     - python >={{ python_min }},<4.0.0
     - click >=8.3.0
+    - colorama >=0.4.6
+    - msgspec >=0.20.0,<1
     - numpy >=1.26.4
-    - orjson
     - pyarrow >=15.0.2
+    - pyfiglet >=1.0.2
     - shapely >=2.1.0
-    - colorama
-    - pyfiglet
-    - tqdm
+    - tqdm >=4.67.3
 
 test:
   imports:
